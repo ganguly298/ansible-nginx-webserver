@@ -1,0 +1,6 @@
+# Ignore local inventory files containing server IPs
+inventory
+inventory.ini
+
+# Ignore Ansible retry logs
+*.retry

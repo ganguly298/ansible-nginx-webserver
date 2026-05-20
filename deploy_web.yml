@@ -1,0 +1,7 @@
+---
+- name: Deploy Nginx Webserver
+  hosts: all    # Ensure this name exists in your inventory.ini
+  become: true        # Gives you sudo rights to install the package
+  
+  roles:
+    - nginx_webserver
